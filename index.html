@@ -6,7 +6,7 @@
     <title>Patrick Mutabazi | Responsibility-Preserving Security Researcher</title>
     <meta
       name="description"
-      content="Patrick Mutabazi is a PhD researcher at NAIST's Cyber Resilience Laboratory. He builds formally verified security that keeps every high-impact digital action tied to the legitimate person and to exactly what they approved: Zero Trust identity, ZT-TOTP, Actor Integrity (AIg) and Proof-of-Intent Authorization (PoIA), alongside machine-learning behavioral biometrics for continuous authentication."
+      content="Patrick Mutabazi is a PhD researcher at NAIST's Cyber Resilience Laboratory. He builds formally verified security that keeps every high-impact digital action tied to the legitimate person and to exactly what they approved: Zero Trust identity, ZT-TOTP, Actor Integrity (AIg) and Proof-of-Intent Authorization (PoIA), now extended to securing AI agents."
     />
     <meta name="author" content="Patrick Mutabazi" />
     <meta name="color-scheme" content="light" />
@@ -37,7 +37,7 @@
           "name": "Cyber Resilience Laboratory, Nara Institute of Science and Technology (NAIST)"
         },
         "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "Carnegie Mellon University Africa" },
+          { "@type": "CollegeOrUniversity", "name": "Carnegie Mellon University" },
           { "@type": "CollegeOrUniversity", "name": "University of Rwanda" }
         ],
         "knowsAbout": [
@@ -47,7 +47,7 @@
           "Zero Trust identity and access management",
           "Formal verification with Tamarin",
           "Behavioral biometrics for continuous authentication",
-          "AI security",
+          "Security of AI agents",
           "Mobile money security"
         ],
         "award": "Valedictorian, CMU Africa Bridge Program (2020)",
@@ -101,10 +101,10 @@
               My doctoral framework, <strong>Responsibility-Preserving Security</strong>, joins
               Zero Trust identity, ZT-TOTP, Actor Integrity (AIg) and Proof-of-Intent Authorization
               (PoIA) into one security chain, each link machine-checked with the Tamarin prover and
-              tested in open prototypes. Alongside it, I apply machine learning to continuous
-              authentication, and I am now extending this work to AI security. It is built for the
-              systems millions of people in Sub-Saharan Africa rely on: mobile money, internet
-              banking and digital public services.
+              tested in open prototypes. It is grounded in the systems millions of people in
+              Sub-Saharan Africa rely on: mobile money, internet banking and digital public services.
+              My current work carries this chain to AI agents that act on a person’s behalf,
+              binding every agent action to verified human intent and authorized scope.
             </p>
             <div class="hero-actions">
               <a
@@ -148,6 +148,14 @@
             <p class="chain-foot">
               Credentials, possession and policy are necessary, but not sufficient. Each link must hold.
             </p>
+            <div class="chain-now">
+              <p class="chain-now-label">Current work: securing AI agents</p>
+              <p>
+                The same chain for a new kind of actor: the delegation must be legitimate, the agent
+                must remain the actor the user delegated, and every action must match the user’s
+                verified intent and authorized scope.
+              </p>
+            </div>
           </figure>
         </div>
 
@@ -155,7 +163,7 @@
           <dl class="now">
             <div>
               <dt>Published</dt>
-              <dd>Adaptation governance for drift-resilient continuous authentication, IEEE Access, 2026</dd>
+              <dd>ZT-TOTP at IEEE CSR 2026, and adaptation governance for continuous authentication in IEEE Access, 2026</dd>
             </div>
             <div>
               <dt>Accepted</dt>
@@ -190,11 +198,12 @@
               about 100 government service processes for Rwanda with GIZ and Irembo.
             </p>
             <p>
-              I care about growing the next generation of security talent. At Carnegie Mellon
-              University Africa I was a graduate teaching assistant for Cyber Defense and Network
-              Security and a volunteer mentor in CyLab-Africa outreach for girls and women in STEM.
-              I also mentor emerging talent through the CyberTalents program, supported by Trend
-              Micro.
+              I care about growing the next generation of security talent. Since 2024, as a research
+              assistant in the Cyber Resilience Laboratory, I have mentored successive cohorts of
+              master’s students daily across the full research cycle. Before that, I was a graduate
+              teaching assistant for Cyber Defense and Network Security at Carnegie Mellon University
+              (CMU-Africa, Kigali), a volunteer mentor in CyLab-Africa outreach for girls and women
+              in STEM, and a mentor in the CyberTalents program supported by Trend Micro.
             </p>
           </div>
           <aside class="facts" aria-label="Quick facts">
@@ -204,8 +213,12 @@
                 <dd>Cyber Resilience Laboratory, NAIST</dd>
               </div>
               <div>
-                <dt>Methods</dt>
-                <dd>Formal verification (Tamarin), secure protocol design, machine learning evaluation, threat modeling</dd>
+                <dt>Research focus</dt>
+                <dd>Post-authentication security, Zero Trust, and security of AI agents</dd>
+              </div>
+              <div>
+                <dt>Research interests</dt>
+                <dd>Identity and access management, authentication and authorization protocols, formal verification, behavioral biometrics, machine learning for fraud detection, cyber resilience</dd>
               </div>
               <div>
                 <dt>Sectors</dt>
@@ -400,6 +413,14 @@
 
 
           <div class="extras">
+            <div class="extra extra-now">
+              <h3>Current work: securing AI agents</h3>
+              <p>
+                I am carrying the chain to AI agents that act on a person’s behalf: the delegation
+                must be legitimate, the agent must remain the actor the user delegated, and every
+                action must match the user’s verified intent and authorized scope.
+              </p>
+            </div>
             <div class="extra">
               <h3>Grounded in the region</h3>
               <p>
@@ -408,14 +429,6 @@
                 those constraints and set research directions.
               </p>
               <p class="refs">FiCloud 2023. Survey preprint, 2025.</p>
-            </div>
-            <div class="extra">
-              <h3>Next: AI security</h3>
-              <p>
-                I am extending these guarantees to AI: binding the actions of AI agents to verified
-                human intent and authorized scope, and hardening AI-driven authentication and fraud
-                detection against adversarial manipulation.
-              </p>
             </div>
           </div>
         </div>
@@ -458,12 +471,21 @@
             <h3 class="pub-year">Conference papers</h3>
             <ol class="pub-list">
               <li class="pub">
+                <p class="pub-title">CABA: Context-Aware Behavioral Biometrics for Continuous Authentication in Internet Banking</p>
+                <p class="pub-authors">F. E. Ndalama, <b>P. Mutabazi</b>, Y. Taenaka, Y. Kadobayashi</p>
+                <p class="pub-venue">
+                  <em>IEEE/IEIE ICCE-Asia 2026</em>. Accepted, November 2026.
+                  <span class="tag tag-quiet">Co-author</span>
+                </p>
+              </li>
+              <li class="pub">
                 <p class="pub-title">ZT-TOTP: A Zero-Trust-Aware Extension for Phishing-Resistant Time-Based One-Time Password</p>
                 <p class="pub-authors"><b>P. Mutabazi</b>, F. E. Ndalama, Y. Taenaka, Y. Kadobayashi</p>
                 <p class="pub-venue">
-                  <em>IEEE International Conference on Cyber Security and Resilience (IEEE CSR 2026)</em>. Presented.
+                  <em>2026 IEEE International Conference on Cyber Security and Resilience (CSR)</em>, pp. 385–390.
                   <span class="tag">Lead author</span>
                 </p>
+                <p class="pub-links"><a href="https://doi.org/10.1109/CSR69374.2026.11759930" target="_blank" rel="noreferrer">DOI: 10.1109/CSR69374.2026.11759930<span class="sr-only"> (opens in a new tab)</span></a></p>
               </li>
               <li class="pub">
                 <p class="pub-title">Proof-of-Intent Authorization (PoIA): Cryptographic Binding of Verified Intent to Action Semantics</p>
@@ -509,36 +531,22 @@
           </div>
 
           <div class="pub-group">
-            <h3 class="pub-year">Accepted</h3>
-            <ol class="pub-list">
-              <li class="pub">
-                <p class="pub-title">CABA: Context-Aware Behavioral Biometrics for Continuous Authentication in Internet Banking</p>
-                <p class="pub-authors">F. E. Ndalama, <b>P. Mutabazi</b>, Y. Taenaka, Y. Kadobayashi</p>
-                <p class="pub-venue">
-                  <em>IEEE/IEIE ICCE-Asia 2026</em>, November 2026.
-                  <span class="tag tag-quiet">Co-author</span>
-                </p>
-              </li>
-            </ol>
-          </div>
-
-          <div class="pub-group">
             <h3 class="pub-year">Under review</h3>
             <ol class="pub-list">
-              <li class="pub">
-                <p class="pub-title">Proof-of-Intent Authorization (PoIA): Enforcing Intent Integrity from Commitment to Execution</p>
-                <p class="pub-authors"><b>P. Mutabazi</b>, F. E. Ndalama, Y. Taenaka, Y. Kadobayashi</p>
-                <p class="pub-venue">
-                  Journal extension of the CSP 2026 paper, submitted to <em>IEEE Access</em>.
-                  <span class="tag">Lead and corresponding author</span>
-                </p>
-              </li>
               <li class="pub">
                 <p class="pub-title">Actor Integrity (AIg): Formalizing Continuity in Post-Authentication Authorization</p>
                 <p class="pub-authors"><b>P. Mutabazi</b>, F. E. Ndalama, Y. Taenaka, Y. Kadobayashi</p>
                 <p class="pub-venue">
                   Submitted to the <em>International Journal of Information Security</em>.
                   <span class="tag">Corresponding author</span>
+                </p>
+              </li>
+              <li class="pub">
+                <p class="pub-title">Proof-of-Intent Authorization (PoIA): Enforcing Intent Integrity from Commitment to Execution</p>
+                <p class="pub-authors"><b>P. Mutabazi</b>, F. E. Ndalama, Y. Taenaka, Y. Kadobayashi</p>
+                <p class="pub-venue">
+                  Journal extension of the CSP 2026 paper, submitted to <em>IEEE Access</em>.
+                  <span class="tag">Lead and corresponding author</span>
                 </p>
               </li>
             </ol>
@@ -580,8 +588,17 @@
 
           <div class="path-grid">
             <div>
-              <h3 class="path-title">Professional experience</h3>
+              <h3 class="path-title">Research and professional experience</h3>
               <ol class="path">
+                <li>
+                  <p class="when">2026 to Present</p>
+                  <p class="what">Research Collaborator, FORGE Project</p>
+                  <p class="where">Carnegie Mellon University Africa</p>
+                  <ul class="points">
+                    <li>Microsoft-funded malware research building on ShellForge and TransForge.</li>
+                    <li>Building an isolated reproduction environment to validate the research pipeline.</li>
+                  </ul>
+                </li>
                 <li>
                   <p class="when">Jun 2023 to Mar 2024</p>
                   <p class="what">Business Analyst (Consultant)</p>
@@ -624,12 +641,19 @@
               <h3 class="path-title">Teaching and mentoring</h3>
               <ol class="path">
                 <li>
-                  <p class="when">During MSc</p>
-                  <p class="what">Graduate Teaching Assistant, Cyber Defense and Network Security</p>
-                  <p class="where">Carnegie Mellon University Africa, Rwanda</p>
+                  <p class="when">2024 to Present</p>
+                  <p class="what">Research Assistant, Cyber Resilience Laboratory</p>
+                  <p class="where">Nara Institute of Science and Technology (NAIST), Japan</p>
                   <ul class="points">
-                    <li>Assisted in laboratory sessions, technical instruction and assessment.</li>
-                    <li>Mentored students.</li>
+                    <li>Mentor successive cohorts of master’s students daily across the full research cycle: shaping research questions, designing methods, troubleshooting implementations, and refining papers and presentations.</li>
+                  </ul>
+                </li>
+                <li>
+                  <p class="when">2022 to 2023</p>
+                  <p class="what">Graduate Teaching Assistant, Cyber Defense and Network Security</p>
+                  <p class="where">Carnegie Mellon University (CMU-Africa, Kigali)</p>
+                  <ul class="points">
+                    <li>Assisted in laboratory sessions, supported assessment and technical instruction, and mentored students.</li>
                   </ul>
                 </li>
                 <li>
@@ -637,7 +661,7 @@
                   <p class="what">Volunteer Mentor and Outreach Contributor</p>
                   <p class="where">CMU Africa and CyLab-Africa initiatives</p>
                   <ul class="points">
-                    <li>Encouraged girls and women in STEM; supported technical learning and mentorship during the MSc program.</li>
+                    <li>Encouraged girls and women in STEM through technical learning and mentorship.</li>
                   </ul>
                 </li>
                 <li>
@@ -645,10 +669,20 @@
                   <p class="what">Cybersecurity Mentor</p>
                   <p class="where">CyberTalents program, supported by Trend Micro</p>
                   <ul class="points">
-                    <li>One-to-one guidance for emerging cybersecurity talent on skills and career pathways.</li>
+                    <li>One-to-one guidance for emerging security talent on skills and career pathways.</li>
                   </ul>
                 </li>
               </ol>
+              <h4 class="teach-title">Teaching areas</h4>
+              <ul class="plain">
+                <li>Introduction to Cybersecurity</li>
+                <li>Information Security</li>
+                <li>Ethical Hacking and Penetration Testing</li>
+                <li>Network Security and Cyber Defense</li>
+                <li>Identity and Zero Trust Security</li>
+                <li>Security Protocols and Formal Verification</li>
+                <li>AI Security</li>
+              </ul>
             </div>
           </div>
 
@@ -660,17 +694,17 @@
                   <p class="when">Expected Sept 2027</p>
                   <p class="what">Doctor of Engineering, Information Science</p>
                   <p class="where">Nara Institute of Science and Technology (NAIST), Japan</p>
-                  <p class="detail">Cyber Resilience Laboratory. Dissertation: Responsibility-Preserving Security: Legitimacy, Actor Continuity, and Intent Integrity in Zero-Trust Digital Systems</p>
+                  <p class="detail">Cyber Resilience Laboratory. Research focus: post-authentication security, Zero Trust, and security of AI agents. Dissertation: Responsibility-Preserving Security: Legitimacy, Actor Continuity, and Intent Integrity in Zero-Trust Digital Systems</p>
                 </li>
                 <li>
                   <p class="when">May 2023</p>
                   <p class="what">MSc in Information Technology, Cybersecurity concentration</p>
-                  <p class="where">Carnegie Mellon University Africa, Rwanda</p>
+                  <p class="where">Carnegie Mellon University (CMU-Africa, Kigali)</p>
                 </li>
                 <li>
                   <p class="when">July 2021</p>
                   <p class="what">BSc in Information Technology</p>
-                  <p class="where">University of Rwanda</p>
+                  <p class="where">University of Rwanda, College of Science and Technology</p>
                 </li>
                 <li>
                   <p class="when">2020</p>

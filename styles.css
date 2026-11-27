@@ -1054,6 +1054,48 @@ b {
   max-width: 48rem;
 }
 
+/* current work: AI agents */
+
+.chain-now {
+  margin-top: 18px;
+  padding: 16px 18px;
+  background: var(--navy);
+  color: var(--on-navy);
+  border-radius: var(--radius-s);
+}
+
+.chain-now-label {
+  color: var(--accent-bright);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.chain-now p:last-child {
+  color: var(--on-navy-soft);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.extra-now {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--on-navy);
+}
+
+.extra-now p {
+  color: var(--on-navy-soft);
+}
+
+.teach-title {
+  margin-top: 28px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
 /* contact */
 
 .contact {
